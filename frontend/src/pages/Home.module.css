@@ -1,0 +1,233 @@
+.wrapper {
+  min-height: 100vh;
+  position: relative;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56, 189, 248, 0.12), transparent);
+  background-color: var(--jarvis-bg);
+  z-index: 0;
+}
+
+.header {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--jarvis-border);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: var(--jarvis-text);
+}
+
+.logout {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--jarvis-muted);
+  background: transparent;
+  border: 1px solid var(--jarvis-border);
+  border-radius: 8px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.logout:hover {
+  color: var(--jarvis-glow);
+  border-color: var(--jarvis-glow);
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+  padding: 2rem;
+  text-align: center;
+}
+
+.tagline {
+  margin-top: 0.35rem;
+  color: var(--jarvis-muted);
+  font-size: 0.95rem;
+}
+
+.panel {
+  width: min(100%, 920px);
+  margin: 2rem auto 0;
+  padding: 1.5rem;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid var(--jarvis-border);
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(16px);
+  text-align: left;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.panelEyebrow {
+  color: var(--jarvis-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.panelTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  margin-top: 0.35rem;
+}
+
+.status {
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  color: var(--jarvis-glow);
+  background: rgba(56, 189, 248, 0.08);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.chatWindow {
+  min-height: 320px;
+  max-height: 420px;
+  overflow-y: auto;
+  padding: 1rem;
+  background: rgba(2, 6, 23, 0.55);
+  border: 1px solid rgba(56, 189, 248, 0.08);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.emptyState {
+  margin: auto;
+  text-align: center;
+  color: var(--jarvis-muted);
+}
+
+.emptyTitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--jarvis-text);
+  margin-bottom: 0.4rem;
+}
+
+.emptyText {
+  max-width: 34rem;
+  margin: 0 auto;
+}
+
+.message {
+  max-width: 75%;
+  padding: 0.95rem 1rem;
+  border-radius: 16px;
+  border: 1px solid rgba(56, 189, 248, 0.12);
+  background: rgba(17, 24, 39, 0.9);
+}
+
+.messageRole {
+  display: inline-block;
+  margin-bottom: 0.35rem;
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--jarvis-accent);
+}
+
+.userMessage {
+  margin-left: auto;
+  background: linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(8, 47, 73, 0.65));
+}
+
+.jarvisMessage {
+  margin-right: auto;
+}
+
+.inputBar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.micButton,
+.sendButton {
+  border: none;
+  border-radius: 14px;
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.micButton {
+  min-width: 92px;
+  background: rgba(15, 23, 42, 0.95);
+  color: var(--jarvis-text);
+  border: 1px solid var(--jarvis-border);
+}
+
+.micActive {
+  color: var(--jarvis-bg);
+  background: linear-gradient(135deg, var(--jarvis-glow), var(--jarvis-accent));
+}
+
+.textInput {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  color: var(--jarvis-text);
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid var(--jarvis-border);
+  border-radius: 14px;
+}
+
+.sendButton {
+  min-width: 100px;
+  color: var(--jarvis-bg);
+  background: linear-gradient(135deg, var(--jarvis-glow), var(--jarvis-accent));
+}
+
+.error {
+  margin-top: 0.85rem;
+  color: var(--jarvis-error);
+}
+
+@media (max-width: 720px) {
+  .header {
+    padding: 1rem;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .panelHeader,
+  .inputBar {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .status {
+    justify-self: start;
+  }
+
+  .message {
+    max-width: 100%;
+  }
+}

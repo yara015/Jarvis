@@ -1,0 +1,5 @@
+backend/.env
+frontend/.env
+backend/alembic.ini
+backend/venv
+backend/alembic/
